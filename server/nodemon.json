@@ -1,0 +1,22 @@
+{
+  "watch": [
+    "index.js",
+    "routes",
+    "controllers",
+    "config",
+    "middleware",
+    "models",
+    "services",
+    "utils",
+    "blockchain",
+    "zk"
+  ],
+  "ignore": [
+    "node_modules",
+    "uploads",
+    "zk/build",
+    "zk/proofs"
+  ],
+  "ext": "js,json",
+  "exec": "node index.js"
+}
